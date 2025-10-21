@@ -1,0 +1,9 @@
+<h2>IDPS Dashboard</h2>
+<p>Blocked IPs:</p>
+<ul>
+  {% for ip in blocked_ips %}
+    <li>{{ ip }}</li>
+  {% empty %}
+    <li>No blocked IPs currently.</li>
+  {% endfor %}
+</ul>
